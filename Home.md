@@ -1,6 +1,6 @@
 ## qspy 사용 설명서
 
-### [datasets](#datasets)
+### [datasets](#https://github.com/GilseungAhn/qspy/wiki/Datasets)
 
 ### utils
 
