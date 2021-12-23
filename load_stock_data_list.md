@@ -26,5 +26,9 @@ qspy.datasets.load_stock_data_list(stock_code_list, start_date=None, end_date=No
 
 ### 예시
 ```python
->>> from qspy.datasets import load_stock_list
+>>> from qspy.datasets import load_stock_data_list
+>>> data_list = load_stock_data_list(['010240', '145020'])
+>>> print(data_list)
 ```
+
+![image](https://user-images.githubusercontent.com/74332652/147189719-f37a769d-f815-4860-9861-6fc48d6cceaf.png)
