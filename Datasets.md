@@ -8,7 +8,7 @@
 * 2021년 12월 15일까지 DART에 제출된 재무제표 (2022년 3월 31일에 업데이트 예정)
 
 ### 함수
-* load_stock_list
-* load_stock_data
-* load_stock_data_list
-* load_fs_data
+* [load_stock_list](https://github.com/GilseungAhn/qspy/wiki/load_stock_list)
+* [load_stock_data](https://github.com/GilseungAhn/qspy/wiki/load_stock_data)
+* [load_stock_data_list](https://github.com/GilseungAhn/qspy/wiki/load_stock_data_list)
+* [load_fs_data](https://github.com/GilseungAhn/qspy/wiki/load_fs_data)
