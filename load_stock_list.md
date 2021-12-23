@@ -24,7 +24,7 @@ qspy.datasets.load_stock_list(market="all", including_futures=False, return_name
 
 
 ### 출력
-**stock_list**: _DataFrame_<br>
+* **stock_list**: _DataFrame_<br>
 조건에 맞는 종목 정보
 
 ### 예시
