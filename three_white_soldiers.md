@@ -26,10 +26,6 @@ qspy.analysis.candle_pattern.three_white_soldiers
         시가를 나타내는 컬럼명
 * **close_col**: _str_, _**default**_: "Close"<br>
         종가를 나타내는 컬럼명
-* **high_col**: _str_, _**default**_: "High"<br>
-        고가를 나타내는 컬럼명
-* **low_col**: _str_, _**default**_: "Low"<br>
-        저가 나타내는 컬럼명
 
 ***
 
