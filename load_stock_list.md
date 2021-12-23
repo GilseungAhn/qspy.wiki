@@ -5,6 +5,8 @@
 qspy.datasets.load_stock_list(market="all", including_futures=False, return_name_and_code_only=True)
 ```
 
+***
+
 ### 인자
 * **market**: _str_, **_default_**= "all"<br>
 반환할 종목이 속한 시장 {`"all"`, `"KOSPI"`, `"KOSDAQ"`}
@@ -22,11 +24,11 @@ qspy.datasets.load_stock_list(market="all", including_futures=False, return_name
 <br>        - True: 종목 이름과 코드만 반환
 <br>        - False: 종목 정보도 같이 포함
 
-
+***
 ### 출력
 * **stock_list**: _DataFrame_<br>
 조건에 맞는 종목 정보
-
+***
 ### 예시
 ```python
 >>> from qspy.datasets import load_stock_list
