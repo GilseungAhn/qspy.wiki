@@ -13,3 +13,6 @@ def bullish_engulfing(
     low_col="Low",
 ):
 ```
+
+```python
+>>> data = f.read()'''
