@@ -3,7 +3,7 @@
 하락 장악형이 발생한 시점을 반환<br>
 
 ```python
-qspy.analysis.candle_pattern.bullish_engulfing
+qspy.analysis.candle_pattern.bearish_engulfing
 ```
 <br>
 
@@ -40,9 +40,9 @@ qspy.analysis.candle_pattern.bullish_engulfing
 ### 예시
 ```python
 >>> from qspy.datasets import load_stock_data
->>> from qspy.analysis import bullish_engulfing
+>>> from qspy.analysis import bearish_engulfing
 >>> data = load_stock_data("005930")
->>> bullish_engulfing(data)
+>>> bearish_engulfing(data)
 
 array([False, False, False, ..., False, False, False])
 ```
