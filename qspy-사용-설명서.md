@@ -5,6 +5,8 @@
 
 ### utils
 
-### analysis
+### [analysis](https://github.com/GilseungAhn/qspy/wiki/analysis)
+
+### [validation](https://github.com/GilseungAhn/qspy/wiki/validation)
 
 ## 예제 코드
