@@ -9,8 +9,8 @@ qspy.datasets.load_fs_data(stock_code_list, account_list, year, quarter, consoli
 ***
 
 ### 인자
-* **stock_code_list**: _array-like_<br>
-수집할 종목 코드로 구성된 배열
+* **stock_code_or_name_list**: _array like_<br>
+수집할 종목 코드 혹은 이름으로 구성된 배열
 
 * **account_list**: _array-like_<br>
 수집할 계정명으로 구성된 배열<br>
