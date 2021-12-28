@@ -6,8 +6,8 @@ qspy.datasets.load_stock_data_list(stock_code_list, start_date=None, end_date=No
 ```
 
 ### 인자
-* **stock_code_list**: _array like_<br>
-수집할 종목 코드로 구성된 배열
+* **stock_code_or_name_list**: _array like_<br>
+수집할 종목 코드 혹은 이름으로 구성된 배열
 * **start_date**: _str_, _**default**_: None <br>
 수집 시작 날짜: YYYY-MM-DD (None으로 입력시 상장일로 설정) 
 * **end_date**: _str_, _**default**_: None <br>
