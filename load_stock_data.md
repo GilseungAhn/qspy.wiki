@@ -8,8 +8,8 @@ qspy.datasets.load_stock_data(stock_code, start_date=None, end_date=None, downlo
 ***
 
 ### 인자
-* **stock_code**: _str_<br>
-수집할 종목 코드
+* **stock_code_or_name**: _str_<br>
+수집할 종목 코드 혹은 이름
 * **start_date**: _str_, _**default**_: None <br>
 수집 시작 날짜: YYYY-MM-DD (None으로 입력시 상장일로 설정) 
 * **end_date**: _str_, _**default**_: None <br>
