@@ -8,7 +8,7 @@ qspy.analysis.candle_pattern.dragon_fly_doji
 <br>
 
 **잠자리형형**: 매수 신호 패턴으로, 다음 그림과 같이 아래 꼬리만 생기는 패턴 <br><br>
-<img src="https://user-images.githubusercontent.com/74332652/147626809-334f4797-8ec5-4353-bee0-1d65b9da9472.png" width="80">
+<img src="https://user-images.githubusercontent.com/74332652/147630675-735ee932-3e78-4e83-a816-700ae39bc7ea.png" width="80">
 <br>
 
 **규칙**
