@@ -1,0 +1,48 @@
+
+### 개요
+망치형이 발생한 시점을 반환<br>
+
+```python
+qspy.analysis.candle_pattern.hammer
+```
+<br>
+
+**망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 음봉을 완전히 감싸는 양봉이 출현한 패턴<br><br>
+<img src="https://user-images.githubusercontent.com/74332652/147626809-334f4797-8ec5-4353-bee0-1d65b9da9472.png" width="80">
+<br>
+
+**규칙**
+* 양봉 생성: 당일 종가 > 당일 시가
+* 고가와 종가가 같음: 당일 고가 == 당일 종가.
+
+
+***
+
+### 인자
+* **data**: DataFrame<br>
+        주가 데이터 (FinanceDataReader나 이 패키지를 통해 수집한 데이터 구조와 일치해야 함)
+* **open_col**: _str_, _**default**_: "Open"<br>
+        시가를 나타내는 컬럼명
+* **close_col**: _str_, _**default**_: "Close"<br>
+        종가를 나타내는 컬럼명
+* **high_col**: _str_, _**default**_: "High"<br>
+        고가를 나타내는 컬럼명
+
+***
+
+### 출력
+* **cond**: _ndarray_ <br>
+망치형이 발생한 시점이 True인 부울 배열
+
+***
+
+### 예시
+```python
+>>> from qspy.datasets import load_stock_data
+>>> from qspy.analysis.candle_pattern import hammer
+>>> data = load_stock_data("삼성전자")
+>>> hammer(data)
+
+array([False, False, False, ..., False, False, False])
+```
+
