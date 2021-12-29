@@ -10,6 +10,7 @@ qspy.analysis.candle_pattern.bullish_engulfing
 **상승장악형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 음봉을 완전히 감싸는 양봉이 출현한 패턴<br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147195674-ce99a77b-266c-4ab8-8705-9e1fc8a818a6.png" width="160">
 <br>
+**규칙**
 * 전일에 음봉 생성: 전일 시가 > 전일 종가
 * 당일에 양봉 생성: 당일 시가 < 당일 종가
 * 전일 음봉이 당일 양봉에 포함: (전일 고가 > 당일 시가) & (전일 저가 < 당일 종가).
