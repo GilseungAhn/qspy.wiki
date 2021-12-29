@@ -30,6 +30,8 @@ qspy.analysis.candle_pattern.hammer
         종가를 나타내는 컬럼명
 * **high_col**: _str_, _**default**_: "High"<br>
         고가를 나타내는 컬럼명
+* **low_col**: _str_, _**default**_: "Low"<br>
+        저가를 나타내는 컬럼명
 * **min_len_tail**: _float_, _**default**_: 0 <br>
         최소 꼬리 길이
 * **min_len_body**: _float_, _**default**_: 0 <br>
