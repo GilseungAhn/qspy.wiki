@@ -7,7 +7,7 @@ qspy.analysis.candle_pattern.inverted_hammer
 ```
 <br>
 
-**망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 캔들 몸통 위에만 꼬리가 생기는 패턴<br><br>
+**역망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 캔들 몸통 위에만 꼬리가 생기는 패턴<br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147629211-6c42c32f-0048-437e-aa39-373a0001edf8.png" width="80">
 <br>
 
