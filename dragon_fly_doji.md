@@ -46,9 +46,9 @@ qspy.analysis.candle_pattern.dragon_fly_doji
 ### 예시
 ```python
 >>> from qspy.datasets import load_stock_data
->>> from qspy.analysis.candle_pattern import hammer
+>>> from qspy.analysis.candle_pattern import dragon_fly_doji
 >>> data = load_stock_data("삼성전자")
->>> hammer(data)
+>>> dragon_fly_doji(data)
 
 array([False, False, False, ..., False, False, False])
 ```
