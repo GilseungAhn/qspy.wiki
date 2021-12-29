@@ -15,6 +15,9 @@ qspy.analysis.candle_pattern.hammer
 * 양봉 생성: 당일 종가 > 당일 시가
 * 고가와 종가가 같음: 당일 고가 == 당일 종가.
 
+**파라미터**
+* 꼬리 길이: 당일 시가 - 당일 저가
+* 몸통 길이: 당일 종가 - 당일 시가
 
 ***
 
@@ -27,6 +30,14 @@ qspy.analysis.candle_pattern.hammer
         종가를 나타내는 컬럼명
 * **high_col**: _str_, _**default**_: "High"<br>
         고가를 나타내는 컬럼명
+* **min_len_tail**: _float_, _**default**_: 0 <br>
+        최소 꼬리 길이
+* **min_len_body**: _float_, _**default**_: 0 <br>
+        최소 몸통 길이
+* **max_len_tail**: _float_, _**default**_: 30 <br>
+        최대 꼬리 길이
+* **max_len_body**: _float_, _**default**_: 30 <br>
+        최대 몸통 길이
 
 ***
 
