@@ -34,7 +34,7 @@ qspy.validation.ror_buy_and_hold
 ```python
 >>> from qspy.datasets import load_stock_data
 >>> from qspy.analysis.candle_pattern import bullish_engulfing
->>> from qspy.validation import ror_using_buy_and_hold 
+>>> from qspy.validation import ror_buy_and_hold 
 >>> data = load_stock_data('010240') # 데이터 불러오기
 >>> patt = bullish_engulfing(data) # 상승장악형이 발생한 시점 계산
 >>> ror_list = ror_buy_and_hold(data, 30, patt) 
