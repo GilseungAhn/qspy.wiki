@@ -13,7 +13,7 @@
 
 ### 함수
 * [hammer](https://github.com/GilseungAhn/qspy/wiki/hammer)
-* [dragon_fly_dogi](https://github.com/GilseungAhn/qspy/wiki/dragon_fly_dogi)
+* [dragon_fly_doji](https://github.com/GilseungAhn/qspy/wiki/dragon_fly_doji)
 * [inverted_hammer](https://github.com/GilseungAhn/qspy/wiki/inverted_hammer)
 * [bullish_engulfing](https://github.com/GilseungAhn/qspy/wiki/bullish_engulfing)
 * [bearish_engulfing](https://github.com/GilseungAhn/qspy/wiki/bearish_engulfing)
