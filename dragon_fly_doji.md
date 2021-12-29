@@ -1,23 +1,21 @@
 
 ### 개요
-망치형이 발생한 시점을 반환<br>
+잠자리형이 발생한 시점을 반환<br>
 
 ```python
-qspy.analysis.candle_pattern.hammer
+qspy.analysis.candle_pattern.dragon_fly_doji
 ```
 <br>
 
-**망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 캔들 몸통 아래에만 꼬리가 생기는 패턴 <br><br>
+**잠자리형형**: 매수 신호 패턴으로, 다음 그림과 같이 아래 꼬리만 생기는 패턴 <br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147626809-334f4797-8ec5-4353-bee0-1d65b9da9472.png" width="80">
 <br>
 
 **규칙**
-* 양봉 생성: 당일 종가 > 당일 시가
-* 고가와 종가가 같음: 당일 고가 == 당일 종가.
+* 고가, 시가, 종가가 같음: 당일 고가 == 당일 종가 == 당일 시가
 
 **파라미터**
-* 꼬리 길이: 당일 시가 - 당일 저가
-* 몸통 길이: 당일 종가 - 당일 시가
+* 꼬리 길이: (당일 시가 - 당일 저가 / 당일 저가) * 100
 
 ***
 
@@ -34,12 +32,8 @@ qspy.analysis.candle_pattern.hammer
         저가를 나타내는 컬럼명
 * **min_len_tail**: _float_, _**default**_: 0 <br>
         최소 꼬리 길이
-* **min_len_body**: _float_, _**default**_: 0 <br>
-        최소 몸통 길이
 * **max_len_tail**: _float_, _**default**_: 30 <br>
         최대 꼬리 길이
-* **max_len_body**: _float_, _**default**_: 30 <br>
-        최대 몸통 길이
 
 ***
 
