@@ -10,6 +10,7 @@ qspy.analysis.candle_pattern.three_white_soldiers
 **적삼병**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 양봉이 사흘 연속 나오면서 종가가 사흘 연속 오르는 캔들 패턴을 말합니다. <br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147195999-3f899f57-b8c6-4fae-ac84-ac820bedee1b.png" width="160">
 <br>
+**규칙**
 * 전전일 종가 < 전일 종가 < 당일 종가
 * 전전일 시가 < 전전일 종가
 * 전일 시가 < 전일 종가
