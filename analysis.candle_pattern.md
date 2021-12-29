@@ -4,6 +4,7 @@
 
 ### 구현된 캔들 패턴
 * 망치형
+* 역망치형
 * 상승 장악형
 * 하락 장악형
 * 적삼병
@@ -11,6 +12,7 @@
 
 ### 함수
 * [hammer](https://github.com/GilseungAhn/qspy/wiki/hammer)
+* [inverted_hammer](https://github.com/GilseungAhn/qspy/wiki/inverted_hammer)
 * [bullish_engulfing](https://github.com/GilseungAhn/qspy/wiki/bullish_engulfing)
 * [bearish_engulfing](https://github.com/GilseungAhn/qspy/wiki/bearish_engulfing)
 * [three_black_crows](https://github.com/GilseungAhn/qspy/wiki/three_black_crows)
