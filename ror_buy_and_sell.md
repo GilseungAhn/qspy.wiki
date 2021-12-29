@@ -35,11 +35,10 @@ qspy.validation.ror_buy_and_hold
 >>> from qspy.datasets import load_stock_data
 >>> from qspy.validation import ror_buy_and_sell
 >>> data = load_stock_data('삼성전자', '2020-01-01', '2020-01-31') # 데이터 불러오기
->>> buy_arr = [False] * 20; buy_arr[0] = True
->>> sell_arr = [False] * 20; sell_arr[10] = True
+>>> buy_arr = [False] * 20; buy_arr[0] = True # 매수 시점 정의
+>>> sell_arr = [False] * 20; sell_arr[10] = True # 매도 시점 정의
 >>> ror_list = ror_buy_and_sell(data, buy_arr, sell_arr) 
 >>> print(ror_list)
-
 [0.09602382246376812]
 ```
 
