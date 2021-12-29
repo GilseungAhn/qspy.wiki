@@ -10,6 +10,7 @@ qspy.analysis.candle_pattern.three_black_crows
 **흑삼병**: 대표적인 매도 신호 패턴으로, 다음 그림과 같이 음봉이 사흘 연속 나오면서 종가가 사흘 연속 하락하는 캔들 패턴을 말합니다. <br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147196521-89a5f942-3240-4b65-a511-09bd1670fd1c.png" width="160">
 <br>
+**규칙**
 * 전전일 종가 > 전일 종가 > 당일 종가
 * 전전일 시가 > 전전일 종가
 * 전일 시가 > 전일 종가
