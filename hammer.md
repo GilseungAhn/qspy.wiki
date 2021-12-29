@@ -7,7 +7,7 @@ qspy.analysis.candle_pattern.hammer
 ```
 <br>
 
-**망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 음봉을 완전히 감싸는 양봉이 출현한 패턴<br><br>
+**망치형**: 대표적인 매수 신호 패턴으로, 다음 그림과 같이 캔들 몸통 아래에만 꼬리가 생기는 패턴 <br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147626809-334f4797-8ec5-4353-bee0-1d65b9da9472.png" width="80">
 <br>
 
