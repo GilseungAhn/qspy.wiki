@@ -3,3 +3,5 @@
 
 ### 함수
 * [ror_buy_and_hold](https://github.com/GilseungAhn/qspy/wiki/ror_buy_and_hold)
+* [ror_buy_and_sell](https://github.com/GilseungAhn/qspy/wiki/ror_buy_and_sell)
+
