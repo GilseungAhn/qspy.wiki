@@ -16,7 +16,7 @@ qspy.analysis.candle_pattern.inverted_hammer
 * 저가와 시가가 같음: 당일 저가 == 당일 시가.
 
 **파라미터**
-* 꼬리 길이: 당일 시가 - 당일 저가
+* 꼬리 길이: 당일 고가 - 당일 종가
 * 몸통 길이: 당일 종가 - 당일 시가
 
 ***
@@ -52,7 +52,7 @@ qspy.analysis.candle_pattern.inverted_hammer
 ### 예시
 ```python
 >>> from qspy.datasets import load_stock_data
->>> from qspy.analysis.candle_pattern import hammer
+>>> from qspy.analysis.candle_pattern import inverted_hammer
 >>> data = load_stock_data("삼성전자")
 >>> inverted_hammer(data)
 
