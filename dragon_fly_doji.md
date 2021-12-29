@@ -39,7 +39,7 @@ qspy.analysis.candle_pattern.dragon_fly_doji
 
 ### 출력
 * **cond**: _ndarray_ <br>
-망치형이 발생한 시점이 True인 부울 배열
+잠자리형이 발생한 시점이 True인 부울 배열
 
 ***
 
