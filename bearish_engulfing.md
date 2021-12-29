@@ -10,6 +10,7 @@ qspy.analysis.candle_pattern.bearish_engulfing
 **하락장악형**: 대표적인 매도 신호 패턴으로, 다음 그림과 같이 양봉을 완전히 감싸는 음봉이 출현한 패턴<br><br>
 <img src="https://user-images.githubusercontent.com/74332652/147194513-3da9291e-a5cf-4d20-86a9-ab92c9013717.png" width="160">
 <br>
+**규칙**
 * 전일에 양봉 생성: 전일 시가 < 전일 종가
 * 당일에 음봉 생성: 당일 시가 > 당일 종가
 * 전일 양봉이 당일 음봉에 포함: (전일 고가 < 당일 시가) & (전일 저가 > 당일 종가).
