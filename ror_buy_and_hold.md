@@ -3,7 +3,7 @@
 매수 시점을 입력받아 특정 기간만큼 보유한 뒤 매도했을 때의 수익률을 계산
 
 ```python
-qspy.validation.ror_using_buy_and_hold
+qspy.validation.ror_buy_and_hold
 ```
 
 
