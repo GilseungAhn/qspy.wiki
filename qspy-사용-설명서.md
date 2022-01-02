@@ -12,4 +12,4 @@
 <br><br>
 ## 예제 코드
 
-### [단일 캔들 패턴에 따른 수익률 비교](https://github.com/GilseungAhn/qspy/wiki/example)
+### [단일 캔들 패턴에 따른 수익률 비교]
